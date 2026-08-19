@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم | PalPrints</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="./css/mainDisgner.css" />
+  </head>
+  <body class="dashboard-page">
+
+    <!-- ========== خلفية باستيل + أشكال ========== -->
+    <div class="pastel-space-background" aria-hidden="true">
+      <span class="pastel-blob blob-top-start"></span>
+      <span class="pastel-blob blob-top-end"></span>
+      <span class="pastel-blob blob-bottom-start"></span>
+      <span class="pastel-blob blob-bottom-end"></span>
+      <span class="pastel-blob blob-middle-end"></span>
+
+      <span class="pastel-bubble bubble-one"></span>
+      <span class="pastel-bubble bubble-two"></span>
+      <span class="pastel-bubble bubble-three"></span>
+      <span class="pastel-bubble bubble-four"></span>
+
+      <svg class="pastel-orbit orbit-top" viewBox="0 0 700 240" preserveAspectRatio="none">
+        <path d="M20 175 C190 230, 250 30, 680 80"></path>
+      </svg>
+      <svg class="pastel-orbit orbit-bottom" viewBox="0 0 900 260" preserveAspectRatio="none">
+        <path d="M20 80 C280 230, 620 230, 880 40"></path>
+      </svg>
+
+      <span class="pastel-star star-one"></span>
+      <span class="pastel-star star-two"></span>
+      <span class="pastel-star star-three"></span>
+      <span class="pastel-star star-four"></span>
+      <span class="pastel-star star-five"></span>
+      <span class="pastel-star star-six"></span>
+      <span class="pastel-star star-seven"></span>
+
+      <span class="pastel-dots dots-one"></span>
+      <span class="pastel-dots dots-two"></span>
+      <span class="pastel-dots dots-three"></span>
+    </div>
+
+    <div class="dashboard-container" id="app">
+
+      <!-- ========== Sidebar ========== -->
+      <aside class="profile-sidebar" id="profileSidebar" aria-label="القائمة الجانبية">
+        <div class="profile-sidebar-header">
+          <a href="index.html" class="profile-brand">
+            <img src="./assets/logoWithoutBackGround.png" class="profile-brand-image" alt="PalPrints" />
+          </a>
+          <button type="button" class="profile-sidebar-close" id="sidebarCloseBtn" aria-label="إغلاق القائمة">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <nav class="profile-sidebar-nav">
+          <a href="#" class="profile-sidebar-link active" aria-current="page">
+            <i class="bi bi-grid"></i><span>لوحة التحكم</span>
+          </a>
+          <a href="uploadDesign.html" class="profile-sidebar-link">
+            <i class="bi bi-cloud-arrow-up"></i><span>رفع تصميم جديد</span>
+          </a>
+          <a href="#" class="profile-sidebar-link">
+            <i class="bi bi-images"></i><span>تصاميمي</span>
+          </a>
+          <a href="#" class="profile-sidebar-link">
+            <i class="bi bi-person"></i><span>الملف الشخصي</span>
+          </a>
+          <a href="#" class="profile-sidebar-link">
+            <i class="bi bi-coin"></i><span>الأرباح</span>
+          </a>
+          <div class="profile-sidebar-divider"></div>
+          <a href="#" class="profile-sidebar-link">
+            <i class="bi bi-gear"></i><span>الإعدادات</span>
+          </a>
+          <a href="#" class="profile-sidebar-link">
+            <i class="bi bi-headset"></i><span>التواصل مع الدعم الفني</span>
+          </a>
+        </nav>
+
+        <button type="button" class="profile-sidebar-logout">
+          <i class="bi bi-box-arrow-right"></i><span>تسجيل الخروج</span>
+        </button>
+      </aside>
+
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+      <!-- ========== المحتوى ========== -->
+      <div class="page-shell">
+        <header class="top-utility-bar">
+          <div class="top-bar-start">
+            <button type="button" class="utility-btn sidebar-toggle-btn" id="sidebarToggle" aria-label="فتح/إغلاق القائمة" aria-expanded="true">
+              <i class="bi bi-arrow-right" id="toggleIcon"></i>
+            </button>
+          </div>
+          <div class="top-bar-end">
+            <a href="notifications.html" class="utility-btn notif-btn" aria-label="الإشعارات">
+              <i class="bi bi-bell"></i>
+              <span class="notif-dot"></span>
+            </a>
+          </div>
+        </header>
+
+        <main class="main-content">
+          <a href="uploadDesign.html" class="cta-banner-btn">
+            <div class="cta-content">
+              <span class="cta-text">حوّل أفكارك المبتكرة إلى تصاميم مذهلة، وابدأ الربح الآن!</span>
+            </div>
+            <div class="cta-icon-wrapper">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </a>
+
+          <!-- إحصائيات -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon icon-purple"><i class="bi bi-palette-fill"></i></div>
+              <div class="stat-body">
+                <h3 class="stat-title">إجمالي التصاميم</h3>
+                <strong class="stat-value counter" data-target="48">0</strong>
+                <div class="stat-trend positive"><i class="bi bi-arrow-up"></i><span>+6 هذا الشهر</span></div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon icon-blue"><i class="bi bi-cart-check-fill"></i></div>
+              <div class="stat-body">
+                <h3 class="stat-title">إجمالي المبيعات</h3>
+                <strong class="stat-value counter" data-target="327">0</strong>
+                <div class="stat-trend positive"><i class="bi bi-arrow-up"></i><span>+12% هذا الشهر</span></div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon icon-indigo"><i class="bi bi-wallet2"></i></div>
+              <div class="stat-body">
+                <h3 class="stat-title">إجمالي الأرباح</h3>
+                <strong class="stat-value"><span class="counter" data-target="8450">0</span> ₪</strong>
+                <div class="stat-trend positive"><i class="bi bi-arrow-up"></i><span>+1,200 ₪ هذا الشهر</span></div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon icon-star"><i class="bi bi-star-fill"></i></div>
+              <div class="stat-body">
+                <h3 class="stat-title">متوسط التقييم</h3>
+                <strong class="stat-value">4.8 / 5</strong>
+                <div class="stat-trend neutral"><span>126 تقييم</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ترند غزة -->
+          <section class="trending-section">
+            <div class="section-header">
+              <div class="section-title-group">
+                <h2 class="section-title"><i class="bi bi-fire fire-icon"></i> ترند غزة</h2>
+                <p class="section-subtitle">اكتشف الأفكار الرائجة الآن وحوّلها إلى تصاميم تلفت الانتباه</p>
+              </div>
+              <a href="#" class="view-more-btn">عرض المزيد <i class="bi bi-arrow-left"></i></a>
+            </div>
+
+            <div class="trending-grid">
+              <article class="trend-card">
+                <div class="card-image">
+                  <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=600&q=80" alt="تخرج غزة 2026" />
+                  <div class="card-badge hot"><i class="bi bi-fire"></i> الأكثر رواجاً</div>
+                  <div class="card-overlay"></div>
+                </div>
+                <div class="card-body">
+                  <div class="card-tags"><span class="tag">موسم التخرج</span><span class="tag">دفعة 2026</span></div>
+                  <h3 class="card-title">تخرج غزة 2026</h3>
+                  <p class="card-desc">خلفيات تخرج • دفعة 2026 • النجاح</p>
+                  <button class="card-btn primary"><i class="bi bi-palette"></i> ابدأ التصميم</button>
+                </div>
+              </article>
+
+              <article class="trend-card">
+                <div class="card-image">
+                  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="غزة والبحر" />
+                  <div class="card-badge growth"><i class="bi bi-graph-up-arrow"></i> +32% هذا الأسبوع</div>
+                  <div class="card-overlay"></div>
+                </div>
+                <div class="card-body">
+                  <div class="card-tags"><span class="tag">الهدوء</span><span class="tag">القوارب</span><span class="tag">الغروب</span></div>
+                  <h3 class="card-title">غزة والبحر</h3>
+                  <p class="card-desc">مشاهد وأماكن • مناظر طبيعية</p>
+                  <button class="card-btn secondary"><i class="bi bi-lightbulb"></i> استلهم فكرة</button>
+                </div>
+              </article>
+
+              <article class="trend-card">
+                <div class="card-image">
+                  <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=600&q=80" alt="عبارات فلسطينية" />
+                  <div class="card-badge cool"><i class="bi bi-stars"></i> رائع فكرة</div>
+                  <div class="card-overlay"></div>
+                </div>
+                <div class="card-body">
+                  <div class="card-tags"><span class="tag">خط عربي</span><span class="tag">كلمات ملهمة</span></div>
+                  <h3 class="card-title">عبارات فلسطينية</h3>
+                  <p class="card-desc">من على هذه الأرض • كلمات وعبارات</p>
+                  <button class="card-btn tertiary"><i class="bi bi-compass"></i> استكشف</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- آخر النشاطات -->
+          <section class="activity-section">
+            <div class="activity-header">
+              <h2 class="activity-title"><i class="bi bi-lightning-charge-fill"></i> آخر النشاطات</h2>
+            </div>
+            <div class="activity-table-wrapper">
+              <table class="activity-table">
+                <thead>
+                  <tr>
+                    <th>النشاط</th>
+                    <th>التفاصيل</th>
+                    <th>الوقت</th>
+                    <th>الحالة</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="activity-name">تم رفع تصميم جديد</td>
+                    <td>تم تحميل تصميم "عبارات فلسطينية - جزاء فلسطين"</td>
+                    <td class="time">منذ 12 دقيقة</td>
+                    <td><span class="status-badge completed"><i class="bi bi-check-circle-fill"></i> مكتمل</span></td>
+                  </tr>
+                  <tr>
+                    <td class="activity-name">اكتمال طلب طباعة</td>
+                    <td>تم بيع تصميم "خبز في قلبي"</td>
+                    <td class="time">منذ 25 دقيقة</td>
+                    <td><span class="status-badge completed"><i class="bi bi-check-circle-fill"></i> مكتمل</span></td>
+                  </tr>
+                  <tr>
+                    <td class="activity-name">إتمام أرباح جديدة</td>
+                    <td>تم إتمام أرباح جديدة من بيع 4 تصاميم</td>
+                    <td class="time">منذ 36 دقيقة</td>
+                    <td><span class="status-badge processing"><i class="bi bi-clock"></i> في الإجراء</span></td>
+                  </tr>
+                  <tr>
+                    <td class="activity-name">تصميم قيد المراجعة</td>
+                    <td>حصل تصميمك على تقييم 4 نجوم</td>
+                    <td class="time">منذ يوم</td>
+                    <td><span class="status-badge review"><i class="bi bi-star-fill"></i> قيد المراجعة</span></td>
+                  </tr>
+                  <tr>
+                    <td class="activity-name">تصميم مرفوض</td>
+                    <td>حصل تصميمك على تقييم 2 نجوم</td>
+                    <td class="time">منذ 5 يوم</td>
+                    <td><span class="status-badge rejected"><i class="bi bi-x-circle-fill"></i> مرفوض</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="./js/masterDisgner.js"></script>
+  </body>
+</html>
